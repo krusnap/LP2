@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Registration - InvestHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>InvestHub</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="events.html">Events</a>
+            <a href="registration.html" class="active">Register</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Event Registration</h2>
+            <p>Register for our upcoming investment events</p>
+        </section>
+
+        <section class="content">
+            <div class="form-container">
+                <h3>Registration Form</h3>
+                <form id="registrationForm" onsubmit="return validateForm()">
+                    <div class="form-group">
+                        <label for="name">Full Name:</label>
+                        <input type="text" id="name" name="name">
+                        <span class="error" id="nameError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address:</label>
+                        <input type="email" id="email" name="email">
+                        <span class="error" id="emailError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mobile">Mobile Number:</label>
+                        <input type="tel" id="mobile" name="mobile">
+                        <span class="error" id="mobileError"></span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="event">Select Event:</label>
+                        <select id="event" name="event">
+                            <option value="">Choose an event</option>
+                            <option value="summit">Startup Investment Summit 2025</option>
+                            <option value="forum">Tech Business Investment Forum</option>
+                            <option value="workshop">Investment Strategy Workshop</option>
+                            <option value="networking">New Year Business Networking Event</option>
+                        </select>
+                    </div>
+
+                    <button type="submit">Register Now</button>
+                </form>
+
+                <div id="successMessage" class="success"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 InvestHub. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

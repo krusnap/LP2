@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Search - InvestHub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>InvestHub</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="events.html" class="active">Events</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h2>Investment Events</h2>
+            <p>Search and explore our upcoming events</p>
+        </section>
+
+        <section class="content">
+            <div class="search-container">
+                <h3>Search Events</h3>
+                <input type="text" id="searchInput" placeholder="Search by keyword..." onkeyup="searchEvents()">
+            </div>
+
+            <div class="events-container">
+                <h3>All Events</h3>
+                <div id="eventList"></div>
+                <p id="noResults" class="no-results">No events found</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 InvestHub. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
